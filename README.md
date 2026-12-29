@@ -11,8 +11,4 @@ I build [OpenLinx](https://github.com/openlinx/openlinx), a local SEO crawler, a
 - [SEO Text Factors](https://github.com/bogzak/seo-text-factors#try-it) — Turn a content audit into specific edits and a check for each change.
 - [YMYL Site Audit](https://github.com/bogzak/ymyl-site-audit#try-it) — Check whether a customer can see the full cost of an offer before checkout.
 
-## Open source contributions
-
-I added a [scripting option to selectolax](https://github.com/rushter/selectolax/pull/228) to handle `<noscript>` when parsing canonical links. I also added [`free_date` parsing for .ru domains](https://github.com/richardpenman/whois/pull/266) to python-whois.
-
 [Contact me on Telegram](https://t.me/bogzak)
