@@ -1,5 +1,3 @@
-# Bogdan Zakharenko
-
 I build Python tools for working with web data and write skills for coding agents.
 
 - [OpenLinx](https://github.com/openlinx/openlinx) is a web crawler that saves each crawl as a SQLite file.
